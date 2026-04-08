@@ -1,0 +1,75 @@
+/* style.css - bổ sung giao diện code & animation mượt */
+.code-block {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.issue-card {
+    transition: all 0.2s ease;
+}
+
+.issue-header {
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s;
+}
+
+.issue-header:hover {
+    background-color: #f8fafc;
+}
+
+.severity-Cực kỳ nghiêm trọng {
+    border-left: 5px solid #dc2626;
+}
+.severity-Nghiêm trọng {
+    border-left: 5px solid #f97316;
+}
+.severity-Không nghiêm trọng {
+    border-left: 5px solid #eab308;
+}
+
+.badge-severity {
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.badge-critical {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.badge-high {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+.badge-low {
+    background-color: #fef9c3;
+    color: #854d0e;
+}
+
+.rotate-icon {
+    transition: transform 0.2s;
+}
+.rotate-icon.expanded {
+    transform: rotate(90deg);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .code-block {
+        font-size: 0.75rem;
+        padding: 0.75rem;
+    }
+}
